@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carte de l'Algérie par régions</title>
+  <style>
+    body { margin: 0; font-family: sans-serif; background: #f4f4f4; }
+    h1 { text-align: center; font-size: 20px; margin: 12px 0 0; }
+    #container { display: flex; justify-content: center; }
+    svg { background: #fff; border: 1px solid #ccc; margin: 10px; }
+    .region:hover { opacity: 0.75; }
+  </style>
+</head>
+<body>
+  <h1>Algérie : division en 4 régions (TopoJSON → GeoJSON, projection Mercator)</h1>
+  <div id="container"></div>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="https://unpkg.com/topojson-client@3"></script>
+  <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Graded Error Bars - Iris Dataset</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      background-color: #ffffff;
+      font-family: "Times New Roman", Times, serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      box-sizing: border-box;
+    }
+
+    #chart {
+      position: relative;
+    }
+
+    svg text {
+      font-family: "Times New Roman", Times, serif;
+      fill: #000000;
+    }
+
+    .axis path,
+    .axis line {
+      stroke: #000000;
+      stroke-width: 1px;
+      shape-rendering: crispEdges;
+    }
+
+    .axis text {
+      font-size: 12px;
+    }
+
+    .axis-label {
+      font-size: 16px;
+    }
+
+    .legend-text {
+      font-size: 14px;
+    }
+
+    .tooltip {
+      position: absolute;
+      pointer-events: none;
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      padding: 8px 10px;
+      font-family: "Times New Roman", Times, serif;
+      font-size: 13px;
+      line-height: 1.4;
+      color: #222;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+      opacity: 0;
+      transition: opacity 0.12s ease;
+    }
+  </style>
+</head>
+<body>
+  <div id="chart"></div>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>

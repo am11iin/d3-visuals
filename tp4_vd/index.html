@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CorrÃ©lations dans la composition du verre</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Georgia, "Times New Roman", serif;
+        color: #222222;
+        background: #ffffff;
+      }
+
+      body {
+        margin: 0;
+        padding: 24px 16px;
+      }
+
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+      }
+
+      #container {
+        position: relative;
+        display: flex;
+        justify-content: center;
+      }
+
+      svg {
+        display: block;
+        width: 600px;
+        max-width: 100%;
+        height: auto;
+      }
+
+      .column-label,
+      .row-label {
+        fill: #222222;
+        font-size: 15px;
+      }
+
+      .correlation-legend {
+        fill: #222222;
+        font-size: 13px;
+      }
+
+      figure {
+        margin: 0;
+      }
+
+      figcaption {
+        margin: 4px auto 0;
+        max-width: 620px;
+        color: #243b5a;
+        font-size: 16px;
+        line-height: 1.65;
+        text-align: center;
+      }
+
+      .tooltip {
+        position: absolute;
+        z-index: 1;
+        padding: 6px 9px;
+        border-radius: 3px;
+        background: #222222;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        font-size: 12px;
+        pointer-events: none;
+        opacity: 0;
+        transition: opacity 100ms ease;
+      }
+
+      .error {
+        color: #a12622;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <figure>
+        <div id="container"></div>
+       
+      </figure>
+    </main>
+    <script src="./index.js"></script>
+  </body>
+</html>
